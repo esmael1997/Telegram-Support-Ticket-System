@@ -1,5 +1,5 @@
-from app.main import run_bot
-
+import asyncio
+from app.db.test_connection import test_database_connection
 
 if __name__ == "__main__":
-    run_bot()
+    asyncio.run(test_database_connection())

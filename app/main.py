@@ -1,5 +1,5 @@
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters
-from app.core.config import BOT_TOKEN
+from app.core.settings import BaseSettings
 from app.bot.handlers.start import start_handler
 from app.bot.handlers.menu import handle_menu
 from app.bot.handlers.ticket import handle_ticket
