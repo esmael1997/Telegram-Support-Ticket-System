@@ -4,6 +4,9 @@ from app.bot.handlers.start import start_handler
 from app.bot.handlers.menu import handle_menu
 from app.bot.handlers.ticket import handle_ticket
 from app.bot.states import WAITING_FOR_ISSUE, MAIN_MENU
+from app.core.settings import settings
+
+token = settings.BOT_TOKEN
 
 
 def run_bot():
